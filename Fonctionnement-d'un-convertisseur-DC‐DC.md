@@ -16,7 +16,16 @@ Si on mesure la tension au point $V_{load}$, on obtiendrait un 48V constant (rel
 Bien qu'il soit très simple, ce circuit possède plusieurs désavantages, notamment:
 - Le _load_ doit être résistif et constant (ce qui n'est pas le cas d'un moteur)
 - La source de tension doit être constante
-- Beaucoup d'énergie est perdue sous forme de chaleur dans R1 
+- Beaucoup d'énergie est perdue sous forme de chaleur dans R1
+
+# Convertisseur _boost_
+Un convertisseur boost permet d'augmenter la tension d'une source.
+
+![image](https://github.com/user-attachments/assets/d5da61b7-14e9-497f-8a5e-fed04df9d997)
+
+L'idée principale d'un convertisseur _boost_ est d'emmagasiner de l'énergie dans une bobine, puis de l'utiliser comme un source en série avec la source principale à intervalles réguliers. La composant `Q1` dans le circuit ci-dessus est une _switch_ contrôlée par un signal [PWM](https://fr.wikipedia.org/wiki/Modulation_de_largeur_d'impulsion). Lorsque ce signal est actif, on crée un court circuit, faisant passer plus de courant dans la bobine. À ce moment, cette dernière emmagasine de l'énergie. Lorsque le signal PWM est à 0V, alors la bobine va relâcher de son énergie dans le reste du circuit, soit le condensateur `C1` et le _load_. En jouant avec le ratio du signal de contrôle, on peut faire varier la tension en sortie.
+
+Le condensteur sert de filtre et permet de réduire l'impact des oscillations rapides du signal PWM.
 
 # Sources d'information
 - https://www.circuitbasics.com/what-are-dc-dc-converters/
