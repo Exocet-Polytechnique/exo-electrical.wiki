@@ -1,3 +1,8 @@
+# NOTE IMPORTANTE
+Cette page est incomplète et n'a pas de lien direct avec les projets de la saison 2025-2026. Elle
+sert simplement de référence pour comprendre le fonctionnement de certains types de convertisseurs
+DC-DC. Vous pouvez la lire pour vos connaissances personnelles à votre guise.
+
 # Introduction
 Comme la tension de sortie de notre pile à combustible n'est pas stable et n'est pas la tension requise par le moteur, il faut mettre un convertisseur DC-DC entre ces deux composants. Ce dernier prend une tension variable en entrée et sort une tension constante (48V dans notre cas) en sortie.
 
@@ -18,7 +23,7 @@ Bien qu'il soit très simple, ce circuit possède plusieurs désavantages, notam
 - La source de tension doit être constante
 - Beaucoup d'énergie est perdue sous forme de chaleur dans R1
 
-# Convertisseur _boost_
+# 2. Convertisseur _boost_
 Un convertisseur boost permet d'augmenter la tension d'une source.
 
 ![image](https://github.com/user-attachments/assets/d5da61b7-14e9-497f-8a5e-fed04df9d997)
