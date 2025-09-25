@@ -1,6 +1,7 @@
 # Description du système
 
 Voici le schéma de puissance en date du 24 septembre 2025. Chaque composant est décrit plus bas.
+<img alt="image" src="https://github.com/user-attachments/assets/be7010ea-4e7a-4cd5-a187-1ff134247089" />
 
 ### Pile à combustible (_fuel cell_)
 ### Batterie auxiliaire (48V)
