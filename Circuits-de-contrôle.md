@@ -3,7 +3,7 @@ nous avons opté de les réaliser à l'aide de MOSFETs de puissance.
 
 Les 4 switches (`NO Switch` ou `NC Switch`; symbole avec un point d'interrogation) du circuit
 suivant sont à réaliser:
-
+<img alt="image" src="https://github.com/user-attachments/assets/be7010ea-4e7a-4cd5-a187-1ff134247089" />
 
 > **Note**: `NO` = _Normally Open_ (ne laisse pas passer le courant lorsque éteint), `NC` =
 > _Normally Closed_ (laisse passer le courant par défaut).
