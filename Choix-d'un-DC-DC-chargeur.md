@@ -28,7 +28,7 @@ https://github.com/Exocet-Polytechnique/exo-electrical/wiki/Fonctionnement-d'un-
 - Courant max: environ 55A, voir
   [la datasheet des piles à combustible](https://polymtlca0.sharepoint.com/:b:/r/sites/Exocet/Shared%20Documents/General/2-%20Documents%20Actifs%20(2024-2025)/1-%20Embarqu%C3%A9%20+%20%C3%89lectrique/Datasheets/Electric%20System%20Components/Hydrogen%20Fuel%20Cell%20-%20Protium-2500/Protium%202500%20user%20guide.pdf?csf=1&web=1&e=29BXV2)
   (2.2 V-I curve) à puissance max recommandée (2.5kW)
-- Tension de sortie: doit pouvoir charger une batterie de 48V (donc souvent autour de 52V)
+- Tension de sortie: doit pouvoir charger une batterie de 48V (donc souvent autour de 52V à 58V)
 - Doit être conçu pour charger une batterie Lithium Ion (les phases de rechargent devraient être
   mentionnées dans le manuel)
 - Voir
@@ -47,4 +47,6 @@ modèle correspondant à nos besoins. Contactez Charles-Éric pour plus d'inform
 
 # Tâches
 1. Contacter Victron Energy pour savoir s'ils seraient intéressés à nous commanditer deux DC-DCs
-2. Chercher sur le site de l'autre compagnie (nom sur Discord ou contactez Charles-Éric)
+2. Chercher sur le site de l'autre compagnie. Ils nous ont aussi offert de les rencontrer en
+   visioconférence au besoin (leur nom est sur Discord et vous pouvez contacter Charles-Éric pour
+   plus d'informations)
