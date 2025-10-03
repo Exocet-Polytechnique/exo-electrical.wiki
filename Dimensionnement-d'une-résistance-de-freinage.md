@@ -24,9 +24,9 @@ de pouvoir dissiper cette énergie à une vitsse suffisante (c'est-à-dire un co
 
 # Tâches
 1. Déterminer / estimer la puissance maximale que pourra produire le moteur en courant de retour
-2. Trouver la tension maximale $V_{max} que peut supporter le moteur à son entrée. ATTENTION: on ne
+2. Trouver la tension maximale $V_{max}$ que peut supporter le moteur à son entrée. ATTENTION: on ne
    pourra jamais dépasser cette tension, même lorsque le moteur renvoit de l'énergie dans le
    système
 3. Calculer le courant minimal $I_{min}$ basé sur les deux valeurs précédentes
-4. Trouver une résistance de $V_{max} / I_{min}\,[\Omega]$ et pouvant supporter la puissance
+4. Trouver une résistance de $V_{max} / I_{min}$ et pouvant supporter la puissance
    déterminée en 1.
