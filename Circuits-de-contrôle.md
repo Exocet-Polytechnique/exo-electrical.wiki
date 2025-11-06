@@ -44,6 +44,13 @@ Il s'agit de la seule _switch_ NC (_normally closed_)
 - Tension et courant à déterminer par les calculs [de dimensionnement de la résistance de
   freinage](https://github.com/Exocet-Polytechnique/exo-electrical/wiki/Dimensionnement-d'une-r%C3%A9sistance-de-freinage)
 
+Le projet de dimensionnement étant en cours, se référer à l'issue en lien avec ce projet pour les dernières mises à jour: https://github.com/Exocet-Polytechnique/exo-electrical/issues/10.
+
+Voici les requis en date du 2025-11-05:
+- Source de 3kW (le moteur)
+- Résistance de charge de $1.5 \Omega$
+- Attention: à cette échelle, la résistivité des câbles ainsi que du MOSFET (donc en série avec la résistance) peuvent avoir un léger impact non-négligeable sur le circuit (voir [ce message](https://discord.com/channels/558422186734387209/1018877993164222476/1418407768011837600) sur Discord; nous avons des câbles en alu). Une fois toutes ces "résistances" considérées, il faut s'assurer que la tension du moteur ne dépasse jamais 58V.
+
 ## _switch_ d'alimentation du moteur
 - 48V (tension de la batterie)
 - (5000W / 48V) * 130% = 135A (nominal)
