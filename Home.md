@@ -4,7 +4,7 @@
 - [Circuits de sécurité](https://github.com/Exocet-Polytechnique/exo-electrical/wiki/Circuits-de-securit%C3%A9)
 - [Dimensionnement d'une résistance de freinage](https://github.com/Exocet-Polytechnique/exo-electrical/wiki/Dimensionnement-d'une-r%C3%A9sistance-de-freinage)
 
-# Pages du schéma générale
+# Pages du schéma général
 Le
 [schéma général d'Exocet](https://github.com/Exocet-Polytechnique/exo-electrical/tree/layout-2025)
 comporte plusieurs pages décrivant chacune des parties du bateau:
