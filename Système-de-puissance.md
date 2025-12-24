@@ -47,27 +47,30 @@ En Amérique du Nord, le diamètre du câble est caractérisé par l'échelle AW
 
 # Description du système
 
-Voici le schéma de puissance en date du 24 septembre 2025. Chaque composant est décrit plus bas.
+Voici le schéma de puissance en date du 2 décembre 2025. Chaque composant est décrit plus bas.
 <img alt="power system (electrical layout)" src="https://github.com/user-attachments/assets/aceafee4-e665-4eb1-a794-eddae3e017eb" />
+> **Note**: les _labels_ suffixées avec `_G`, `_S` et `_UART` sont les connexions vers le PCB de contrôle du système de haute puissance. Ce PCB n'est pas représenté sur l'image.
 
-### Pile à combustible (_fuel cell_)
-### Batterie auxiliaire (48V)
-### DC-DC chargeur
-### Moteur
-### Résistance de freinage
-### _Switches_
-### Fusibles
-### Résistances de type _shunt_
+Le schéma complet est disponible ici:
+- [version KiCad](https://github.com/Exocet-Polytechnique/exo-electrical/tree/layout-2025)
+- [version pdf](https://discord.com/channels/558422186734387209/560539634153553940/1445569977330434259)
+
+## MOSFETs (_switches_ électroniques)
+
+Les MOSFETs permettent de contrôller certains interrupteurs placés à travers le circuit. Il y en a quatre au total avec des circuits légèrements différents:
+- `BOP_CTRL`: pour contrôler le _balance of plant_ des piles à combustibles (voir section sur les piles à combustibles plus bas);
+- `FC_CTRL`: pour isoler le _charge controller_ de la pile à combustible. Dans certains cas d'urgence, il faut isoler toutes les sources d'énergie;
+- `MOTOR_CTRL`: pour contrôler l'alimentation du moteur. Dans certains scénarios d'urgence (ex. si le pilote tombe à l'eau), il faut isoler le moteur. De plus, si le bateau se fait remorquer, il faut aussi l'isoler du reste du système afin qu'il ne renvoie pas de courant dans des composants qui ne supportent pas de courant de retour. Cet interrupteur comporte deux MOSFETs;
+- `BRAKE_CTRL`: lorsque le bateau se fait remorquer (généralement en cas de problème), il faut que l'énergie produite par le moteur puisse être dissipée. Autrement, le moteur pourrait s'endommager par surtension. Cet interrupteur doit être fermé par défaut (quand il n'est pas alimenté). Voir la page [Dimensionnement d'une résistance de freinage](https://github.com/Exocet-Polytechnique/exo-electrical/wiki/Dimensionnement-d'une-r%C3%A9sistance-de-freinage)
+
+Pour plus d'informations, consulter la page [Circuits de contrôle](https://github.com/Exocet-Polytechnique/exo-electrical/wiki/Circuits-de-contr%C3%B4le).
+
+## Pile à combustible
+> **Note**: au moment d'écrire cette page, on attend encore les résultats des tests pour savoir si une pile à combustible sera suffisante pour notre système. La topologie (2 en série, 2 en parallèle avec 2 DC-DC, etc.) pourrait être portée à changer. Le schéma actuel présente le circuit dans le cas où une seule pile à combustible suffirait.
+
+La pile à combustible est l'élément principal d'un bateau à l'hydrogène, permettant de faire la conversion d'énergie chimique (contenue dans les molécules d'hydrogène) en énergie électrique. Le modèle utilsé par Exocet est conçu pour produire jusqu'à 2.5 kW d'énerige électrique. Sa tension de sortie n'est par contre pas régulée. En effet, elle peut varier de 72V (sans charge) à environ 52V (à puissance maximale).
 
 # Règles de la compétition
 _À venir..._
 
-> **Note**: voir section 5.7 pour les boutons d'arrêt d'urgence, tel que décrit dans le requis pour
-> ce projet.
-
-# Questions à répondre par la compétition (sept. 2025)
-- À quel ground est-ce que le frame doit être connecté? Le shield des câbles de puissance, le
-  ground du moteur (non recommandé par le manufacturier) ou le ground de la télémétrie?
-- Est-ce que le bouton d'arrêt d'urgence doit couper la batterie de télémétrie, même si cela
-  empêche la lecture de données des manomètres et capteurs de température?
-- Qu'est ce que le _ESC_ et que représentent les connexions du requis `ENERGY_REQ_181`?
+> **Note**: demander à un chef sur Discord pour avoir accès aux règles de 2026 (en attendant d'avoir un Drive fonctionnel).
