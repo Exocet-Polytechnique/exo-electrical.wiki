@@ -57,7 +57,7 @@ Le schéma complet est disponible ici:
 
 ## MOSFETs (_switches_ électroniques)
 
-Les MOSFETs permettent de contrôller certains interrupteurs placés à travers le circuit. Il y en a quatre au total avec des circuits légèrements différents:
+Les MOSFETs permettent sont utilsés comme interrupteurs à quatre endoits dans le circuit:
 - `BOP_CTRL`: pour contrôler le _balance of plant_ des piles à combustibles (voir section sur les piles à combustibles plus bas);
 - `FC_CTRL`: pour isoler le _charge controller_ de la pile à combustible. Dans certains cas d'urgence, il faut isoler toutes les sources d'énergie;
 - `MOTOR_CTRL`: pour contrôler l'alimentation du moteur. Dans certains scénarios d'urgence (ex. si le pilote tombe à l'eau), il faut isoler le moteur. De plus, si le bateau se fait remorquer, il faut aussi l'isoler du reste du système afin qu'il ne renvoie pas de courant dans des composants qui ne supportent pas de courant de retour. Cet interrupteur comporte deux MOSFETs;
